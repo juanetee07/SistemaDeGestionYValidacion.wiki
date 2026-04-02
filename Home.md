@@ -71,8 +71,8 @@ Frontend → Backend → Base de Datos
 
 ## Repositorios
 
-* Frontend: (agregar enlace)
-* Backend: (agregar enlace)
+* Frontend: https://github.com/MayraMoy/Frontend_Informate_UPC
+* Backend: https://github.com/Tiag4/Backend_Informate_UPC
 
 ---
 
