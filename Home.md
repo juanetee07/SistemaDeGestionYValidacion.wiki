@@ -1,32 +1,111 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>Sistema de Gestión y Validación de Información Académica</h1><hr><h2>¿Qué es este proyecto?</h2><p>El Sistema de Gestión y Validación de Información Académica es una plataforma web diseñada para mejorar la administración y difusión de información institucional dentro de la comunidad educativa.</p><p>Su propósito es ofrecer un espacio centralizado donde estudiantes, docentes, personal administrativo y autoridades puedan acceder a información oficial, consultar resoluciones académicas, mantenerse informados mediante noticias institucionales y participar de manera organizada dentro del entorno educativo.</p><p>La plataforma busca fortalecer la transparencia institucional, optimizar la comunicación interna y garantizar la trazabilidad de la información publicada.</p><hr><h2>Objetivo Principal</h2><p>Transformar la gestión y comunicación institucional en un proceso:</p><ul><li><p>Más organizado.</p></li><li><p>Más transparente.</p></li><li><p>Más seguro.</p></li><li><p>Más accesible para toda la comunidad educativa.</p></li><li><p>Basado en información validada y estructurada.</p></li></ul><hr><h2>Funcionalidades Principales</h2>
-Módulo | Descripción
--- | --
-Inicio | Información institucional y acceso general al sistema
-Noticias | Gestión y publicación de novedades institucionales
-Resoluciones Académicas | Administración completa de resoluciones institucionales
-Usuarios | Gestión de usuarios registrados
-Roles y Permisos | Control de acceso según perfil institucional
-Comentarios | Participación e interacción de usuarios
-Auditoría | Registro y seguimiento de acciones realizadas
+# Sistema de Gestión y Validación de Resoluciones Académicas
 
-<hr><h2>Resoluciones Académicas</h2><p>Uno de los componentes principales del sistema es el módulo de Resoluciones Académicas, encargado de gestionar el ciclo completo de vida de una resolución institucional.</p><p>Este módulo permite:</p><ul><li><p>Crear resoluciones académicas.</p></li><li><p>Editar información y documentos asociados.</p></li><li><p>Gestionar categorías y etiquetas.</p></li><li><p>Solicitar y aprobar resoluciones.</p></li><li><p>Publicar resoluciones oficiales.</p></li><li><p>Archivar resoluciones históricas.</p></li><li><p>Mantener un historial completo de modificaciones.</p></li><li><p>Administrar versiones de documentos.</p></li><li><p>Realizar búsquedas avanzadas mediante filtros.</p></li></ul><p>Para garantizar la integridad de la información, toda resolución registra su autor, fecha de creación, modificaciones realizadas y estado de aprobación correspondiente.</p><hr><h2>Arquitectura del Sistema</h2><p>La solución implementa una arquitectura en capas basada en Spring Boot que favorece la organización, escalabilidad y mantenibilidad del proyecto.</p><pre><code class="language-text">Frontend
-    ↓
-Controllers
-    ↓
-Services
-    ↓
-Repositories (JPA)
-    ↓
-MySQL
-</code></pre><p>Las principales capas del sistema son:</p><ul><li><p>Controller: expone los servicios REST.</p></li><li><p>Service: implementa las reglas de negocio.</p></li><li><p>Repository: gestiona el acceso a datos mediante JPA.</p></li><li><p>Entity: representa el modelo de dominio.</p></li><li><p>DTO: permite la transferencia segura de información.</p></li><li><p>Security: administra autenticación y autorización.</p></li></ul><hr><h2>Tecnologías Utilizadas</h2><h3>Backend</h3><ul><li><p>Java 17</p></li><li><p>Spring Boot 3.5.14</p></li><li><p>Spring Data JPA</p></li><li><p>Maven</p></li><li><p>Lombok</p></li><li><p>Bean Validation</p></li></ul><h3>Base de Datos</h3><ul><li><p>MySQL 8+</p></li></ul><h3>Frontend</h3><ul><li><p>React</p></li></ul><h3>Herramientas de Desarrollo</h3><ul><li><p>Git</p></li><li><p>GitHub</p></li><li><p>Draw.io</p></li><li><p>StarUML</p></li></ul><hr><h2>Modelo de Información</h2><p>El sistema se basa en un modelo relacional que contempla la gestión de:</p><ul><li><p>Usuarios.</p></li><li><p>Roles.</p></li><li><p>Noticias.</p></li><li><p>Resoluciones académicas.</p></li><li><p>Categorías.</p></li><li><p>Etiquetas.</p></li><li><p>Comentarios.</p></li><li><p>Historial de cambios.</p></li><li><p>Archivos adjuntos.</p></li><li><p>Auditoría.</p></li></ul><p>Este modelo permite garantizar la consistencia de la información y la correcta aplicación de permisos según el rol de cada usuario.</p><hr><h2>Metodología de Trabajo</h2><p>El proyecto se desarrolla utilizando Git Flow como estrategia de organización del código fuente.</p><p>Las ramas principales utilizadas son:</p><pre><code class="language-text">main
+## Descripción General
+
+Este proyecto corresponde al backend del **Sistema de Gestión y Validación de Resoluciones Académicas**, una aplicación web destinada a centralizar la gestión de información institucional dentro de una institución educativa.
+
+La plataforma permite administrar:
+
+- Noticias institucionales
+- Resoluciones académicas
+- Comentarios de usuarios
+- Gestión de usuarios y roles
+- Autenticación y autorización
+- Validación de información
+
+Su objetivo principal es mejorar la transparencia, la organización y la participación de la comunidad educativa.
+
+---
+
+## Tecnologías Utilizadas
+
+| Tecnología | Versión |
+|------------|----------|
+| Java | 17 |
+| Spring Boot | 3.5.14 |
+| Maven | Última estable |
+| MySQL | 8+ |
+| Spring Data JPA | Incluido |
+| Lombok | Incluido |
+| Validation | Incluido |
+| DevTools | Incluido |
+
+---
+
+## Integrantes
+
+- Mayra Moyano
+- Juan Larcher
+- Tiago Nicolitsis
+
+---
+
+## Recursos y Repositorios
+
+Toda la documentación, código fuente y material relacionado con el proyecto se encuentra distribuido en los siguientes recursos.
+
+### Repositorio Principal de Documentación
+
+Contiene la documentación general del proyecto, incluyendo análisis, requisitos, diagramas UML, modelo entidad-relación, casos de uso, reglas de negocio y documentación funcional.
+
+🔗 https://github.com/juanetee07/SistemaDeGestionYValidacion
+
+### Documentación del Proyecto
+
+Espacio colaborativo donde se almacenan entregables, diagramas, documentación de análisis, planificación y material de apoyo para el desarrollo.
+
+🔗 https://drive.google.com/drive/folders/1yVQ3Deye0pFSO-RJy3KsgJKkcko_ohHu?usp=drive_link
+
+### Frontend
+
+Aplicación cliente desarrollada con React, encargada de la interfaz de usuario y la experiencia de navegación dentro del sistema.
+
+🔗 https://github.com/MayraMoy/Frontend_Informate_UPC
+
+### Backend
+
+API REST desarrollada con Java 17, Spring Boot y MySQL, responsable de la lógica de negocio, seguridad, persistencia y gestión de la información institucional.
+
+🔗 https://github.com/juanetee07/BackendForoUPC
+
+---
+
+## Estado del Proyecto
+
+🚧 Proyecto actualmente en desarrollo.
+
+### Funcionalidades implementadas
+
+- Estructura base del proyecto.
+- Persistencia mediante Spring Data JPA.
+- Gestión de usuarios y roles.
+- Gestión de noticias institucionales.
+- Gestión de resoluciones académicas.
+- Control de permisos por rol.
+
+### Próximas funcionalidades
+
+- Implementación de autenticación JWT.
+- Auditoría avanzada.
+- Historial de versiones.
+- Gestión avanzada de archivos adjuntos.
+- Sistema de notificaciones.
+- Dashboard administrativo.
+- Métricas e indicadores institucionales.
+
+---
+
+## Metodología de Trabajo
+
+El proyecto se desarrolla utilizando **Git Flow** como estrategia de trabajo colaborativo.
+
+### Estructura de ramas
+
+```text
+main
 │
 └── develop
       ├── feature/resoluciones
       ├── feature/noticias
       ├── feature/usuarios
       └── feature/comentarios
-</code></pre><p>La incorporación de nuevas funcionalidades se realiza mediante ramas feature, integrándose posteriormente en develop y finalmente en main una vez validadas.</p><p>El equipo trabaja utilizando:</p><ul><li><p>Commits descriptivos.</p></li><li><p>Pull Requests.</p></li><li><p>Revisión colaborativa de cambios.</p></li><li><p>Integración continua de funcionalidades.</p></li></ul><hr><h2>Equipo de Desarrollo</h2><ul><li><p>Mayra Yazmín Moyano</p></li><li><p>Juan Cruz Larcher</p></li><li><p>Tiago Nicolitsis</p></li></ul><hr><h2>Estado Actual</h2><p>🚧 El proyecto se encuentra actualmente en desarrollo activo.</p><h3>Funcionalidades implementadas</h3><ul><li><p>Estructura base del sistema.</p></li><li><p>Persistencia de datos mediante JPA.</p></li><li><p>Gestión de usuarios.</p></li><li><p>Gestión de noticias institucionales.</p></li><li><p>Gestión de resoluciones académicas.</p></li></ul><h3>Próximas funcionalidades</h3><ul><li><p>Implementación de autenticación JWT.</p></li><li><p>Auditoría avanzada.</p></li><li><p>Historial de versiones.</p></li><li><p>Sistema de notificaciones.</p></li><li><p>Dashboard administrativo.</p></li><li><p>Métricas e indicadores institucionales.</p></li></ul><hr><h2>Visión Futura</h2><p>El proyecto busca convertirse en una herramienta integral para la gestión de información académica, permitiendo a las instituciones educativas centralizar procesos, mejorar la comunicación interna y disponer de información confiable para la toma de decisiones.</p></body></html><!--EndFragment-->
-</body>
-</html>
